@@ -58,7 +58,6 @@
   // 粒子效果-从光标位置发出
   const createParticles = (x, y) => {
     const particleCount = 8;
-    // 热点已设置为左上角(0,0)，粒子直接从点击位置发出
     const adjustedX = x;
     const adjustedY = y;
 
@@ -115,3 +114,4 @@
     createParticles(e.clientX, e.clientY)
   );
 })();
+
