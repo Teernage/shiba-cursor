@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "鼠标样式",
+  "version": "1.0",
+  "description": "自动应用自定义鼠标样式",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["mouse.png"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
