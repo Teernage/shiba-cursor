@@ -7,7 +7,7 @@
   style.textContent = `
     /* 默认鼠标替换为柴犬 */
     * {
-      cursor: url('${iconUrl}') 12 12, auto !important;
+      cursor: url('${iconUrl}') 0 0, auto !important;
     }
     
     /* 可点击元素恢复原生手形指针 */
@@ -58,8 +58,9 @@
   // 粒子效果-从光标位置发出
   const createParticles = (x, y) => {
     const particleCount = 8;
-    const adjustedX = x - 12;
-    const adjustedY = y - 12;
+    // 热点已设置为左上角(0,0)，粒子直接从点击位置发出
+    const adjustedX = x;
+    const adjustedY = y;
 
     for (let i = 0; i < particleCount; i++) {
       const particle = document.createElement('div');
